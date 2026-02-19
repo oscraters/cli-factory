@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agentic CLI Generator"
+  short_description: "Plan and build host-optimized API/SDK CLI generators"
+  default_prompt: "Design or implement a host-optimized CLI generator with human and agent modes."
